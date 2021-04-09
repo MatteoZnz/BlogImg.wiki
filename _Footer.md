@@ -1,0 +1,1 @@
+![]([[/documents/Python Scripts/MMs_Hiking/blog/static/blog/Home.jpg|ALT TEXT]])
